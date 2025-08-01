@@ -1,0 +1,14 @@
+body {
+  background-color: #fef6ff; /* heller rosa Hintergrund */
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: darkviolet;
+  text-align: center;
+}
+
+p {
+  font-size: 18px;
+  color: #333333;
+}
